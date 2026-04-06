@@ -145,7 +145,7 @@ public class MCStatusServer {
         resp.put(nullStr( HytaleServer.get().getConfig().getServerName() ));
         resp.put(nullStr(gameType));
         resp.put(nullStr(map));
-        resp.put(nullStr(String.valueOf( Universe.get().getPlayerCount()+111 )));
+        resp.put(nullStr(String.valueOf( Universe.get().getPlayerCount() )));
         resp.put(nullStr(String.valueOf( Math.max(HytaleServer.get().getConfig().getMaxPlayers(), 0) )));
         // Little-Endian für hostport im Basic Stat
         resp.put((byte) (hostPort & 0xFF));
@@ -179,7 +179,7 @@ public class MCStatusServer {
         putKV(resp, "version", this.getVersion());
         putKV(resp, "plugins", "");
         putKV(resp, "map", map);
-        putKV(resp, "numplayers", String.valueOf( Universe.get().getPlayerCount()+11 ) );
+        putKV(resp, "numplayers", String.valueOf( Universe.get().getPlayerCount() ) );
         putKV(resp, "maxplayers", String.valueOf( Math.max(HytaleServer.get().getConfig().getMaxPlayers(), 0) ));
         putKV(resp, "hostport", String.valueOf(hostPort));
         putKV(resp, "hostip", hostIp);
