@@ -1,0 +1,8 @@
+{
+  "Group": "games.player.query",
+  "Name": "HytQuery",
+  "Version": "1.1.0",
+  "Author": "KaterXP",
+  "Description": "A simple Minecraft Status Query Protocol Adapter",
+  "Main": "games.player.query.HytQueryPlugin"
+}
