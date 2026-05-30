@@ -6,8 +6,9 @@ group = 'games.player.query'
 version = '1.1.0'
 
 java {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
 }
 
 repositories {
@@ -20,7 +21,7 @@ repositories {
 
 
 dependencies {
-    implementation("com.hypixel.hytale:Server:+")
+    implementation("com.hypixel.hytale:Server:0.5.3")
     implementation 'com.google.code.gson:gson:2.10.1'
 
 }
